@@ -1,8 +1,5 @@
 # 🚀 Yapay Zeka İletişim Sanatında Ustalaşın
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 Bu depo, farklı yapay zeka dil modellerinden (ChatGPT, Claude, Gemini, Midjourney vb.) en yüksek verimi alabilmeniz amacıyla hazırlanmış **Prompt Engineering (İstem Mühendisliği)** şablonlarını ve yönetim araçlarını barındırır.
 
 [![Lisans: MIT](https://img.shields.io/badge/Lisans-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
